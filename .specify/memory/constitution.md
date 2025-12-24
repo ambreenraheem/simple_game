@@ -1,55 +1,60 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: none -> 1.0.0
+- Added principles:
+  - I. Game Title and Purpose
+  - II. Core Game Rules
+  - III. Scoring System
+  - IV. Fair Play and Accessibility
+  - V. User Interface Principles
+  - VI. Technical and Platform Guidelines
+  - VII. Amendments and Updates
+- Removed sections: none
+- Templates requiring updates:
+  - ✅ .specify/templates/plan-template.md
+- Follow-up TODOs: none
+-->
+# Balloon Blast Carnival Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Game Title and Purpose
+The objective of "Balloon Blast Carnival" is to provide a fun, inclusive, and accessible casual gaming experience for players of all ages. The game is centered around popping virtual balloons in a vibrant and friendly carnival setting.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Core Game Rules
+- Each game session has a fixed time limit.
+- Balloons of various colors will appear on the screen at random intervals and positions.
+- Players interact with the game by clicking or tapping on the balloons to "pop" them.
+- The game begins when the player clicks the "Start" button and ends when the timer runs out.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Scoring System
+- Points are awarded for each successfully popped balloon.
+- Different balloon colors may have different point values.
+- Special bonus balloons may appear, granting extra points.
+- There is no penalty for missed balloons to ensure a stress-free experience.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Fair Play and Accessibility
+- The game is strictly non-violent. Popping balloons is a playful interaction.
+- It is designed to be suitable for both children and adults.
+- Controls are simple and intuitive (single click/tap).
+- Visuals are cartoon-friendly and colorful.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. User Interface Principles
+- The design shall be colorful, vibrant, and reminiscent of a cartoon carnival.
+- All interactive elements, such as buttons, must be clear, legible, and easily identifiable.
+- Text must be readable against all backgrounds.
+- Animations and sound effects should be friendly, cheerful, and enhance the user experience without being distracting.
 
-### [PRINCIPLE_6_NAME]
+### VI. Technical and Platform Guidelines
+- The game must run on standard, modern web browsers.
+- It is designed to be integrated within a Django-based web application.
+- The implementation will use standard web technologies (HTML, CSS, JavaScript).
 
+### VII. Amendments and Updates
+Future amendments to these rules may be made to improve the game. All updates will be implemented in a way that maintains the core principles of fairness and fun, ensuring that fundamental gameplay is not broken for existing players.
 
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This constitution is the authoritative guide for the design and development of "Balloon Blast Carnival". All development and updates must adhere to these principles. Proposed changes that affect core gameplay must be reviewed to ensure they align with the game's purpose of being fun, inclusive, and accessible.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2025-12-25 | **Last Amended**: 2025-12-25
